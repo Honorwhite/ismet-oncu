@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <radialGradient id="bgBlue" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#DBF2FD"/>
+      <stop offset="100%" stop-color="#CBEBFB"/>
+    </radialGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#132B47" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgBlue)"/>
+  <!-- Soft pastel floating circles -->
+  <circle cx="170" cy="120" r="38" fill="#FFFFFF" fill-opacity="0.35"/>
+  <circle cx="640" cy="340" r="52" fill="#FFFFFF" fill-opacity="0.3"/>
+
+  <!-- Folded Cool Compress Towel (Left) -->
+  <g filter="url(#softShadow)">
+    <rect x="178" y="218" width="166" height="96" rx="28" fill="#FFFFFF"/>
+    <rect x="178" y="218" width="166" height="48" rx="24" fill="#F3FAFE"/>
+    <path d="M198 266h126" stroke="#D5ECFA" stroke-width="4" stroke-linecap="round"/>
+    <!-- Cool water droplets -->
+    <path d="M236 150c0 0-16 20-16 32a16 16 0 1 0 32 0c0-12-16-32-16-32Z" fill="#6EC7ED"/>
+    <path d="M276 172c0 0-11 14-11 22a11 11 0 1 0 22 0c0-8-11-22-11-22Z" fill="#9ADAF5"/>
+  </g>
+
+  <!-- Sleek Pediatric Digital Thermometer (Center) -->
+  <g filter="url(#softShadow)">
+    <rect x="372" y="96" width="66" height="236" rx="33" fill="#FFFFFF"/>
+    <rect x="386" y="128" width="38" height="72" rx="14" fill="#E6F5FD"/>
+    <path d="M396 154h18M396 168h12" stroke="#55BEE8" stroke-width="4" stroke-linecap="round"/>
+    <!-- Mercury / warm indicator -->
+    <circle cx="405" cy="286" r="18" fill="#F26457"/>
+    <rect x="399" y="220" width="12" height="62" rx="6" fill="#F26457"/>
+    <circle cx="399" cy="280" r="5" fill="#FFABA4"/>
+  </g>
+
+  <!-- Pastel Water Glass (Right) -->
+  <g filter="url(#softShadow)">
+    <path d="M498 186h104l-14 134a20 20 0 0 1-20 18h-36a20 20 0 0 1-20-18l-14-134Z" fill="#FFFFFF" fill-opacity="0.92"/>
+    <path d="M506 232h88l-10 84a14 14 0 0 1-14 12h-40a14 14 0 0 1-14-12l-10-84Z" fill="#9ADAF5"/>
+    <ellipse cx="550" cy="186" rx="52" ry="10" fill="#F5FBFF"/>
+  </g>
+</svg>

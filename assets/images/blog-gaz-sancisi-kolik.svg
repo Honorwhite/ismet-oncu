@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <radialGradient id="bgPink" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFECEA"/>
+      <stop offset="100%" stop-color="#FFE4E2"/>
+    </radialGradient>
+    <filter id="sh3" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#132B47" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgPink)"/>
+  <circle cx="170" cy="340" r="46" fill="#FFFFFF" fill-opacity="0.35"/>
+
+  <!-- Warm Plush Bear Tummy Pillow (Left-Center) -->
+  <g filter="url(#sh3)">
+    <circle cx="268" cy="158" r="34" fill="#FFF7EC"/>
+    <circle cx="268" cy="158" r="18" fill="#FDE1D9"/>
+    <circle cx="412" cy="158" r="34" fill="#FFF7EC"/>
+    <circle cx="412" cy="158" r="18" fill="#FDE1D9"/>
+    <rect x="234" y="152" width="212" height="174" rx="86" fill="#FFFBF5"/>
+    <!-- Sleeping calm bear face -->
+    <path d="M294 224c6 7 18 7 24 0" stroke="#7A5C52" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M362 224c6 7 18 7 24 0" stroke="#7A5C52" stroke-width="4.5" stroke-linecap="round"/>
+    <ellipse cx="340" cy="242" rx="14" ry="10" fill="#F4A89F"/>
+    <circle cx="276" cy="244" r="10" fill="#FFC5BF"/>
+    <circle cx="404" cy="244" r="10" fill="#FFC5BF"/>
+    <!-- Warm heart on tummy -->
+    <path d="M340 296c-2-1.8-18-13-18-23 0-5.8 4.4-9.8 9.6-9.8 3.6 0 6.8 2 8.4 5 1.6-3 4.8-5 8.4-5 5.2 0 9.6 4 9.6 9.8 0 10-16 21.2-18 23Z" fill="#FF9B95"/>
+  </g>
+
+  <!-- Baby Massage Oil Bottle + Chamomile (Right) -->
+  <g filter="url(#sh3)">
+    <rect x="524" y="132" width="36" height="32" rx="10" fill="#F7C938"/>
+    <rect x="498" y="160" width="88" height="162" rx="34" fill="#FFFFFF" fill-opacity="0.95"/>
+    <rect x="510" y="212" width="64" height="96" rx="22" fill="#FFF1BD"/>
+    <!-- Chamomile flower -->
+    <g transform="translate(612 288)">
+      <circle cx="0" cy="-16" r="10" fill="#FFFFFF"/>
+      <circle cx="15" cy="-5" r="10" fill="#FFFFFF"/>
+      <circle cx="10" cy="13" r="10" fill="#FFFFFF"/>
+      <circle cx="-10" cy="13" r="10" fill="#FFFFFF"/>
+      <circle cx="-15" cy="-5" r="10" fill="#FFFFFF"/>
+      <circle cx="0" cy="0" r="10" fill="#F7C938"/>
+    </g>
+  </g>
+</svg>

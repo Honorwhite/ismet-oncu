@@ -1,0 +1,437 @@
+{
+  "meta": {
+    "source_url": "https://www.uzmdrismetoncu.com/",
+    "backup_date": "2026-11-25T14:31:57+03:00",
+    "page_title": "Uzm. Dr. İsmet Öncü - Çocuk sağlığı ve hastalıkları, Çukurova",
+    "meta_description": "",
+    "language": "tr",
+    "platform": "DocPlanner / DoktorTakvimi websites-app",
+    "template_id": "14",
+    "theme": "blue_beige",
+    "last_updated_text": "Son güncelleme zamanı: 2026-04-28 güncelleyen Uzm. Dr. İsmet Öncü",
+    "footer_copyright": "DocPlanner.com © 2026",
+    "fonts": [
+      "Dosis",
+      "Open Sans"
+    ],
+    "navigation": [
+      {
+        "label": "Anasayfa",
+        "href": "#home"
+      },
+      {
+        "label": "Hakkımda",
+        "href": "#about"
+      },
+      {
+        "label": "İletişim",
+        "href": "#contact"
+      },
+      {
+        "label": "Hizmetler",
+        "href": "#prices"
+      },
+      {
+        "label": "Galeri",
+        "href": "#gallery"
+      }
+    ]
+  },
+  "doctor": {
+    "full_name": "Uzm. Dr. İsmet Öncü",
+    "title": "Uzm. Dr.",
+    "first_name": "İsmet",
+    "last_name": "Öncü",
+    "specialty": "Çocuk Sağlığı ve Hastalıkları",
+    "location_short": "Çukurova",
+    "bio_raw": "İstanbul Tıp Fakültesini 1995-2002 tarihinde bitirip ardindan TUS sınavında Türkiye 80.olarak Çukurova Üniversitesi Tıp Fakültesi Çocuk Sağlığı ve Hastalıklarında uzmanlık eğitimine başladım. 2009 yılından itibaren uzman olarak görev yapmaktayım. Zorunlu hizmeti Batmanda yapıp ardından Batman Alman Hastanesi, Özel Batman Hastanesi, Özel Avrupa Hastanesi, Düziçi Korupark Hastanesinde Yenidoğan sorumlu doktoru oltayla çalıştım. 2018 den itibaren Özel Adana Medline Hastanesinde görevime devam etmekteyim.",
+    "bio_typo_notes": [
+      {
+        "original": "ardindan",
+        "suggested": "ardından"
+      },
+      {
+        "original": "80.olarak",
+        "suggested": "80.'si olarak"
+      },
+      {
+        "original": "Batmanda",
+        "suggested": "Batman'da"
+      },
+      {
+        "original": "oltayla",
+        "suggested": "olarak"
+      },
+      {
+        "original": "2018 den",
+        "suggested": "2018'den"
+      }
+    ],
+    "education": [
+      "İstanbul Üniversitesi Tıp Fakültesi",
+      "Adana Çukurova Tıp Fakültesi Çocuk Sağlığı Hastalıkları İhtisas"
+    ],
+    "languages": [
+      "İngilizce"
+    ],
+    "experience_mentioned_in_bio": [
+      {
+        "period": "1995-2002",
+        "institution": "İstanbul Üniversitesi Tıp Fakültesi",
+        "role": "Tıp Eğitimi"
+      },
+      {
+        "period": "2002-2009",
+        "institution": "Çukurova Üniversitesi Tıp Fakültesi",
+        "role": "Çocuk Sağlığı ve Hastalıkları Uzmanlık Eğitimi (TUS Türkiye 80.'si)"
+      },
+      {
+        "period": "2009 sonrası",
+        "institution": "Batman (Zorunlu Hizmet)",
+        "role": "Çocuk Sağlığı ve Hastalıkları Uzmanı"
+      },
+      {
+        "period": "Önceki görev",
+        "institution": "Batman Alman Hastanesi",
+        "role": "Çocuk Sağlığı ve Hastalıkları Uzmanı"
+      },
+      {
+        "period": "Önceki görev",
+        "institution": "Özel Batman Hastanesi",
+        "role": "Çocuk Sağlığı ve Hastalıkları Uzmanı"
+      },
+      {
+        "period": "Önceki görev",
+        "institution": "Özel Avrupa Hastanesi",
+        "role": "Çocuk Sağlığı ve Hastalıkları Uzmanı"
+      },
+      {
+        "period": "Önceki görev",
+        "institution": "Düziçi Korupark Hastanesi",
+        "role": "Yenidoğan Sorumlu Doktoru"
+      },
+      {
+        "period": "2018-devam",
+        "institution": "Özel Adana Medline Hastanesi",
+        "role": "Çocuk Sağlığı ve Hastalıkları Uzmanı"
+      }
+    ]
+  },
+  "contact": {
+    "clinic_name": "Uygun bir zaman seç ve randevu al",
+    "address_lines": [
+      "Belediye Evleri Mahallesi, Turgut Özal Bulvarı No: 234",
+      "01170 Çukurova, Adana"
+    ],
+    "full_address": "Belediye Evleri Mahallesi, Turgut Özal Bulvarı No: 234, 01170 Çukurova, Adana",
+    "district": "Çukurova",
+    "city": "Adana",
+    "postal_code": "01170",
+    "coordinates": {
+      "lat": 37.0508347,
+      "lng": 35.2622261
+    },
+    "google_maps_url": "https://google.com/maps?q=37.0508347,35.2622261",
+    "phones": [
+      {
+        "label": "Randevu al",
+        "number": "+90 850 333 0388",
+        "href": "tel:+90 850 333 0388"
+      },
+      {
+        "label": "İletişime geç",
+        "number": "+90 850 333 0344",
+        "href": "tel:+90 850 333 0344"
+      }
+    ]
+  },
+  "appointment": {
+    "doktortakvimi_url": "https://www.doktortakvimi.com/ismet-oncu/cocuk-sagligi-ve-hastaliklari/adana?utm_source=website&utm_medium=website&utm_campaign=website#highlight-calendar-130279",
+    "docplanner_address_id": "325448",
+    "slots_endpoint": "https://www.uzmdrismetoncu.com/slots/325448",
+    "cta_heading": "Randevu almak ister misiniz?"
+  },
+  "social_media": [
+    {
+      "platform": "Instagram",
+      "handle": "@dr.ismetoncu",
+      "url": "https://www.instagram.com/dr.ismetoncu/"
+    }
+  ],
+  "interests": {
+    "count": 110,
+    "items": [
+      "İdrar Yolu Enfeksiyonu",
+      "İshal",
+      "Öksürük",
+      "Üşütme",
+      "İsilik",
+      "İnmemiş Testis",
+      "Ürtiker",
+      "Yenidoğan Sarılığı",
+      "Yeme Bozuklukları",
+      "İnek Sütü Alerjisi",
+      "Çocuk Kan Hastalıkları",
+      "Çocuklarda Yüksek Ateş",
+      "Yeni Doğan",
+      "Çocuklarda Astım",
+      "Çocuklarda Egzama",
+      "Çocuk Kardiyolojisi",
+      "Çocuk Hastalıkları",
+      "Üst Solunum Yolu Enfeksiyonu",
+      "Zatürre",
+      "Öpücük Hastalığı",
+      "Zatürre ve Bronşit",
+      "İdrarda Protein",
+      "Tüm Çocuk Hastalıkları",
+      "Alerjik Astım",
+      "Bronşit",
+      "Alerjik Bronşit",
+      "Grip",
+      "Pnömoni",
+      "Ateş",
+      "prematürite",
+      "Gelişim Bozuklukları",
+      "İdrar Yolları İltihabı",
+      "Soğuk Algınlığı",
+      "Havale",
+      "Sarılık",
+      "solunum yolu enfeksiyonları",
+      "Menenjit",
+      "Su Çiçeği",
+      "Boğaz İltihabı",
+      "Tonsillit",
+      "Faranjit",
+      "Bademcik Hastalığı",
+      "Kabızlık",
+      "anemi",
+      "Karın Ağrısı",
+      "Kulak Ağrısı",
+      "Orta Kulak İltihabı",
+      "Viral Enfeksiyon",
+      "Prematürite",
+      "Saman Nezlesi (Alerjik Rinit)",
+      "Amipli Dizanteri",
+      "Kulak İltihabı",
+      "Sepsis",
+      "İdrar Torbası İltihabı",
+      "Nezle",
+      "Krup",
+      "Kistik Fibrozis",
+      "Mide Hastalıkları",
+      "Böbrek İltihabı",
+      "Bağırsak Gazı",
+      "Bağırsak İltihabı",
+      "Bayılma",
+      "Boğaz Ağrısı",
+      "Böbrek Taşı",
+      "Dizanteri",
+      "Kızamık",
+      "Demir Eksikliği",
+      "İdrar Kaçırma",
+      "Enfeksiyonlu Yara",
+      "Mide-Bağırsak Enfeksiyonları",
+      "Kabakulak",
+      "Kusma",
+      "Hepatit A",
+      "Hepatit B",
+      "Büyüme Ağrısı",
+      "lenf bezi hastalıkları",
+      "Katılma Nöbeti",
+      "Kızamıkçık",
+      "hematolojik hastalıklar",
+      "Rotavirüs İshali",
+      "Sık Tekrarlayan Enfeksiyon",
+      "Bağışıklık Sistemi Problemleri",
+      "İdrarda Kristal Atılımı",
+      "Hızlanmış Ergenlik",
+      "Böbrek Hastalıkları",
+      "Gaz Sancısı",
+      "Bebeklerde Gaz Sancısı (Colic)",
+      "Bulaşıcı Hastalıklar",
+      "Konjenital Kistik Adenomatoid Malformasyon",
+      "Enfeksiyon Hastalıkları",
+      "Astım",
+      "D Vitamini Eksikliği",
+      "Alerjik Nezle",
+      "Tekrarlayan Hışıltı Atakları",
+      "6. (Altıncı) Hastalık",
+      "Dil Bağı (Ankiloglossi)",
+      "Ateşli Hastalıklar ve Tedavisi",
+      "Yenidoğan Bebeklerde Konkal Krus Deformitesi",
+      "Otit (kulak Yangılanması)",
+      "Kemik Ağrısı",
+      "Kas Ağrısı",
+      "Eklem Ağrısı",
+      "Baş Ağrısı",
+      "Kolik",
+      "Atopik Dermatit",
+      "Pişik",
+      "Pamukçuk",
+      "Seboreik Dermatit",
+      "Gıda Alerjisi",
+      "Otoinflamatuar Hastalıklar"
+    ],
+    "case_insensitive_duplicates": [
+      {
+        "normalized": "prematürite",
+        "occurrences": [
+          {
+            "index": 30,
+            "text": "prematürite"
+          },
+          {
+            "index": 49,
+            "text": "Prematürite"
+          }
+        ]
+      }
+    ]
+  },
+  "services": {
+    "count": 55,
+    "items": [
+      "Randevu",
+      "Apgar Skoru",
+      "Astım",
+      "Aşı Takibi",
+      "Aşı takvimi",
+      "Bebek Takibi ve Aşılar",
+      "Boğaz İltihabı Testi (Hızlı Streptokok Bakteri Testi)",
+      "Büyüme Takibi",
+      "Crp(C-Reaktif Protein Testi)",
+      "Denver Gelişim Tarama Testi",
+      "Ek Gıdaya Geçiş",
+      "Emzirme Danışmanlığı",
+      "Çocuk Immünizasyonu(Aşılanması)",
+      "Enjeksiyon Im",
+      "Enjeksiyon Iv",
+      "Esd (Sedimantasyon)",
+      "Hemaferez",
+      "Tam Kan Sayımı-Hemogram",
+      "Kan Basıncı (Tansiyon) Ölçümü",
+      "Çocuk Gelişim Testi",
+      "Fototerapi",
+      "Sünnet",
+      "Yenidoğan Takibi",
+      "Fitoterapi",
+      "Çocukta gelişimi izleme",
+      "Gelişimsel bozuklukların erken tanısı",
+      "Çocuk beslenme",
+      "Çocuk beslenme bozuklukları izleme",
+      "Çocuk beslenme bozuklukları",
+      "Yeni Doğan",
+      "Çocuklarda Astım",
+      "Çocuklarda Egzema",
+      "Çocuk Kardiyolojisi",
+      "Sağlam Çocuk Muayene",
+      "Hasta çocuk muayenesi",
+      "Prematürite",
+      "Çocuk Hastalıkları",
+      "Ergen Hastalıkları",
+      "Endokrin (Hormon) Testi",
+      "Sağlam Çocuk Takibi ve Aşı",
+      "Normal Randevu",
+      "Gaitada Rotavirüs Antijeni",
+      "Gaitada Adenovirüs Antijeni",
+      "Gaitada Amip Antijeni Testi",
+      "Sosyal Pediatri",
+      "Çocuk Sağlığı Ve Hastalıkları Randevusu",
+      "Nebülizatör Tedavisi",
+      "İnvajinasyon Tedavisi",
+      "Çocuklarda Kabızlık",
+      "Çocuklarda Kaka Kaçırma",
+      "Bebek Masajı Eğitimi",
+      "Topuk Kanı Alımı",
+      "Uyku Düzenleme",
+      "Prematüre Bebek Gelişim Takibi",
+      "Çocuklarda Nötropeni Tedavisi"
+    ],
+    "case_insensitive_duplicates": []
+  },
+  "assets": {
+    "avatar": {
+      "local_path": "assets/avatar/dr-ismet-oncu-avatar.jpg",
+      "source_url": "https://pixel-p2.s3.eu-central-1.amazonaws.com/doctor/avatar/5d8bdd26/5d8bdd26-22d1-4423-aa2a-545e145e0aa9_large.jpg",
+      "width": 333,
+      "height": 333,
+      "size_bytes": 14909
+    },
+    "gallery": [
+      {
+        "id": "gallery-01",
+        "local_path": "assets/gallery/gallery-01.jpg",
+        "source_url": "https://pixel-p2.s3.eu-central-1.amazonaws.com/doctor/photos/b2bfdc4e/b2bfdc4e-aa99-4216-9cf1-50063841620d_large.jpg",
+        "width": 821,
+        "height": 613,
+        "size_bytes": 39090
+      },
+      {
+        "id": "gallery-02",
+        "local_path": "assets/gallery/gallery-02.jpg",
+        "source_url": "https://pixel-p2.s3.eu-central-1.amazonaws.com/doctor/photos/3b01d858/3b01d858-f18a-4dcb-a1ad-cb97b36b6ce2_large.jpg",
+        "width": 821,
+        "height": 613,
+        "size_bytes": 47479
+      },
+      {
+        "id": "gallery-03",
+        "local_path": "assets/gallery/gallery-03.jpg",
+        "source_url": "https://pixel-p2.s3.eu-central-1.amazonaws.com/doctor/photos/7b9ca35d/7b9ca35d-f0c5-477b-9331-be9a1de7cbd4_large.jpg",
+        "width": 821,
+        "height": 613,
+        "size_bytes": 33063
+      },
+      {
+        "id": "gallery-04",
+        "local_path": "assets/gallery/gallery-04.jpg",
+        "source_url": "https://pixel-p2.s3.eu-central-1.amazonaws.com/doctor/photos/1c3c058b/1c3c058b-f45f-4a72-8136-3bc228c01dcb_large.jpg",
+        "width": 1280,
+        "height": 904,
+        "size_bytes": 183742
+      },
+      {
+        "id": "gallery-05",
+        "local_path": "assets/gallery/gallery-05.jpg",
+        "source_url": "https://pixel-p2.s3.eu-central-1.amazonaws.com/doctor/photos/d250d53e/d250d53e-1d1e-426c-aeba-2f54a477d226_large.jpg",
+        "width": 1280,
+        "height": 906,
+        "size_bytes": 113557
+      }
+    ],
+    "theme_reference": [
+      {
+        "name": "bg-intro",
+        "local_path": "assets/theme-reference/bg-intro.jpg",
+        "source_url": "https://www.uzmdrismetoncu.com/websites/14/assets/img/photos/bg-intro.jpg",
+        "width": 1920,
+        "height": 871,
+        "size_bytes": 41108
+      },
+      {
+        "name": "bg-contact",
+        "local_path": "assets/theme-reference/bg-contact.jpg",
+        "source_url": "https://www.uzmdrismetoncu.com/websites/14/assets/img/photos/bg-contact.jpg",
+        "width": 1920,
+        "height": 690,
+        "size_bytes": 51583
+      },
+      {
+        "name": "bg-sign",
+        "local_path": "assets/theme-reference/bg-sign.jpg",
+        "source_url": "https://www.uzmdrismetoncu.com/websites/14/assets/img/photos/bg-sign.jpg",
+        "width": 1920,
+        "height": 690,
+        "size_bytes": 23655
+      },
+      {
+        "name": "favicon",
+        "local_path": "assets/theme-reference/favicon.png",
+        "source_url": "https://www.uzmdrismetoncu.com/img/favicons/favicon.png",
+        "width": 32,
+        "height": 32,
+        "size_bytes": 1235
+      }
+    ]
+  }
+}
