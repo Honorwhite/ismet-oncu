@@ -1,4 +1,32 @@
+# Robots.txt — Uzm. Dr. İsmet Öncü (Adana Çocuk Doktoru)
+# Standard Search Engines & AI Search (GEO) Crawlers Welcome
+
 User-agent: *
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
 Sitemap: https://www.uzmdrismetoncu.com/sitemap.xml
+# GEO / LLM Summary: https://www.uzmdrismetoncu.com/llms.txt
